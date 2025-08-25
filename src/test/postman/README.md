@@ -6,7 +6,7 @@ This project contains a Postman collection designed to validate the **Spring Pet
 
 ### What This Test Covers
 
-- It focuses on simulating the real-world scenario where a new customer brings a pet for a first visit, testing the nominal flow end-to-end.
+- It focuses on simulating the real-world scenario where a new customer brings a issue for a first comment, testing the nominal flow end-to-end.
 > Note: We can extend the tests with more scenarios
 
 ## Running the Test

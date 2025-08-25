@@ -36,7 +36,7 @@ There is an actuator health check route as well:
 * [http://localhost:9966/petclinic/actuator/health](http://localhost:9966/petclinic/actuator/health)
 
 ## 📖 OpenAPI REST API Documentation
-This project provides a RESTful API for managing a veterinary clinic's **owners, pets, veterinarians, visits, and specialties**.
+This project provides a RESTful API for managing a veterinary clinic's **reporters, issues, veterinarians, comments, and specialties**.
 
 ### **Access Swagger UI**
 Swagger UI is available at: [http://localhost:9966/petclinic/swagger-ui.html](http://localhost:9966/petclinic/swagger-ui.html).
@@ -49,20 +49,20 @@ API documentation (OAS 3.1) is accessible at: [http://localhost:9966/petclinic/v
 | **Method** | **Endpoint** | **Description** |
 |-----------|------------|----------------|
 | **Owners** |  |  |
-| **GET** | `/api/owners` | Retrieve all pet owners |
-| **GET** | `/api/owners/{ownerId}` | Get a pet owner by ID |
-| **POST** | `/api/owners` | Add a new pet owner |
-| **PUT** | `/api/owners/{ownerId}` | Update an owner’s details |
-| **DELETE** | `/api/owners/{ownerId}` | Delete an owner |
-| **GET** | `/api/owners/{ownerId}/pets/{petId}` | Get a pet by ID (owner’s pet) |
-| **PUT** | `/api/owners/{ownerId}/pets/{petId}` | Update pet details (owner’s pet) |
-| **POST** | `/api/owners/{ownerId}/pets` | Add a new pet to an owner |
-| **POST** | `/api/owners/{ownerId}/pets/{petId}/visits` | Add a vet visit for a pet |
+| **GET** | `/api/reporters` | Retrieve all issue reporters |
+| **GET** | `/api/reporters/{ownerId}` | Get a issue reporter by ID |
+| **POST** | `/api/reporters` | Add a new issue reporter |
+| **PUT** | `/api/reporters/{ownerId}` | Update an reporter’s details |
+| **DELETE** | `/api/reporters/{ownerId}` | Delete an reporter |
+| **GET** | `/api/reporters/{ownerId}/issues/{petId}` | Get a issue by ID (reporter’s issue) |
+| **PUT** | `/api/reporters/{ownerId}/issues/{petId}` | Update issue details (reporter’s issue) |
+| **POST** | `/api/reporters/{ownerId}/issues` | Add a new issue to an reporter |
+| **POST** | `/api/reporters/{ownerId}/issues/{petId}/comments` | Add a vet comment for a issue |
 | **Pets** |  |  |
-| **GET** | `/api/pets` | Retrieve all pets |
-| **GET** | `/api/pets/{petId}` | Get a pet by ID |
-| **PUT** | `/api/pets/{petId}` | Update pet details |
-| **DELETE** | `/api/pets/{petId}` | Delete a pet |
+| **GET** | `/api/issues` | Retrieve all issues |
+| **GET** | `/api/issues/{petId}` | Get a issue by ID |
+| **PUT** | `/api/issues/{petId}` | Update issue details |
+| **DELETE** | `/api/issues/{petId}` | Delete a issue |
 | **Vets** |  |  |
 | **GET** | `/api/vets` | Retrieve all veterinarians |
 | **GET** | `/api/vets/{vetId}` | Get a vet by ID |
@@ -70,11 +70,11 @@ API documentation (OAS 3.1) is accessible at: [http://localhost:9966/petclinic/v
 | **PUT** | `/api/vets/{vetId}` | Update vet details |
 | **DELETE** | `/api/vets/{vetId}` | Delete a vet |
 | **Pet Types** |  |  |
-| **GET** | `/api/pettypes` | Retrieve all pet types |
-| **GET** | `/api/pettypes/{petTypeId}` | Get a pet type by ID |
-| **POST** | `/api/pettypes` | Add a new pet type |
-| **PUT** | `/api/pettypes/{petTypeId}` | Update pet type details |
-| **DELETE** | `/api/pettypes/{petTypeId}` | Delete a pet type |
+| **GET** | `/api/pettypes` | Retrieve all issue types |
+| **GET** | `/api/pettypes/{petTypeId}` | Get a issue type by ID |
+| **POST** | `/api/pettypes` | Add a new issue type |
+| **PUT** | `/api/pettypes/{petTypeId}` | Update issue type details |
+| **DELETE** | `/api/pettypes/{petTypeId}` | Delete a issue type |
 | **Specialties** |  |  |
 | **GET** | `/api/specialties` | Retrieve all vet specialties |
 | **GET** | `/api/specialties/{specialtyId}` | Get a specialty by ID |
@@ -82,11 +82,11 @@ API documentation (OAS 3.1) is accessible at: [http://localhost:9966/petclinic/v
 | **PUT** | `/api/specialties/{specialtyId}` | Update a specialty |
 | **DELETE** | `/api/specialties/{specialtyId}` | Delete a specialty |
 | **Visits** |  |  |
-| **GET** | `/api/visits` | Retrieve all vet visits |
-| **GET** | `/api/visits/{visitId}` | Get a visit by ID |
-| **POST** | `/api/visits` | Add a new visit |
-| **PUT** | `/api/visits/{visitId}` | Update a visit |
-| **DELETE** | `/api/visits/{visitId}` | Delete a visit |
+| **GET** | `/api/comments` | Retrieve all vet comments |
+| **GET** | `/api/comments/{visitId}` | Get a comment by ID |
+| **POST** | `/api/comments` | Add a new comment |
+| **PUT** | `/api/comments/{visitId}` | Update a comment |
+| **DELETE** | `/api/comments/{visitId}` | Delete a comment |
 | **Users** |  |  |
 | **POST** | `/api/users` | Create a new user |
 

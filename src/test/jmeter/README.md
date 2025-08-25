@@ -6,8 +6,8 @@ This JMeter test plan is designed to benchmark and measure the scalability of th
 
 ### What This Test Covers
 
-- Creating, updating, retrieving, and deleting **owners** and **pets**.
-- Scheduling and managing **vet visits**.
+- Creating, updating, retrieving, and deleting **reporters** and **issues**.
+- Scheduling and managing **vet comments**.
 - Configurable workload parameters for **scalability testing**.
 
 ## Running the Test
